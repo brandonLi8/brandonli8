@@ -1,25 +1,25 @@
 <pre>
 $ neofetch
 
- <a href=''>,........................,</a>
-<a href=''>.,cloxOK00000KK00OOOOO00Okxdoc;..</a>
-    <a href=''>..lXMMM0l:;;,,;;:cox0XNMMWKkc'.</a>               Brandon Li
-    <a href=''>. cxMMMd,           ..;dXMMWKo.</a>               ----------
-      <a href=''>coWMMd, '............cOWMMWOc,.</a>             School: UC Berkeley
-      <a href=''>coWMMd,  ';oxKWWWWWWWWl,0MMMMK:.</a>            Pronouns: He/Him/His
-      <a href=''>coWMMd,      .dMMMMk.  .OMMMMO. .</a>           Website: <strong><a href='https://brandonwli.com'>https://brandonwli.com</a></strong>
-      <a href=''>coWMMd,      .lWMMM0.  NMMMKc. .</a>            Experience: <strong><a href='https://github.com/microsoft'>@Microsoft</a></strong>, <strong><a href='https://github.com/phetsims'>@PhET Interactive Simulations</a></strong>
-      <a href=''>coWMMO:,,    ,xWMMMM. MMNOl'.</a>               Communities: <strong><a href='https://github.com/codebase-berkeley'>@Codebase</a></strong>, <strong><a href='https://github.com/fairviewhs'>@Fairview Web Team</a></strong>
-      <a href=''>coWMMWX0OOOOO0KNWMMMMMMW0o,.</a>
-      <a href=''>coWMMk,      .',:ldxOXMMWXOo,.</a>
-      <a href=''>coWMMd,       :OK0Ko.,l0WMMMNx,.</a>            Contact
-      <a href=''>coWMMd,       lNMMMx.  .kMMMMMk.</a>            -------
-      <a href=''>coWMMd,       lNMMMx.   ;KMMMMX:</a>            Email: brandon.li@berkeley.edu
-      <a href=''>cdMMMd,       lNMMMx.  .kMMMW0:.</a>            Linkedin: <strong><a href='https://www.linkedin.com/in/brandon-w-li'>https://www.linkedin.com/in/brandon-w-li</a></strong>
-      <a href=''>cOMMMk'.......lNMMMx.  .OMW0o.</a>
-<a href=''>.';;:l0WMMMMMWXK0OkkxkKWMMx..dko:.          . l;.</a>
-<a href=''>.,ccllllllllllllllllllOWMMMx...          .'l0k. .</a>
-                    <a href=''>,OMMNx:;cccccccc;cokXWMMK; .</a>
-               <a href=''>.,ccldKWMMMMMMWNNNNNNWWMWWNo. .</a>
-                <a href=''>''''''''''''''''''''''''''</a>
+ <a href='https://github.com/brandonLi8/brandonLi8'>,........................,</a>
+<a href='https://github.com/brandonLi8/brandonLi8'>.,cloxOK00000KK00OOOOO00Okxdoc;..</a>
+    <a href='https://github.com/brandonLi8/brandonLi8'>..lXMMM0l:;;,,;;:cox0XNMMWKkc'.</a>               Brandon Li
+    <a href='https://github.com/brandonLi8/brandonLi8'>. cxMMMd,           ..;dXMMWKo.</a>               ----------
+      <a href='https://github.com/brandonLi8/brandonLi8'>coWMMd, '............cOWMMWOc,.</a>             Role: Senior Software Engineer | Tech Lead
+      <a href='https://github.com/brandonLi8/brandonLi8'>coWMMd,  ';oxKWWWWWWWWl,0MMMMK:.</a>            School: UC Berkeley CS '23
+      <a href='https://github.com/brandonLi8/brandonLi8'>coWMMd,      .dMMMMk.  .OMMMMO. .</a>           Website: <strong><a href='https://brandonwli.com'>https://brandonwli.com</a></strong>
+      <a href='https://github.com/brandonLi8/brandonLi8'>coWMMd,      .lWMMM0.  NMMMKc. .</a>            Experience: <strong><a href='https://ziphq.com'>@Zip</a></strong>, <strong><a href='https://github.com/microsoft'>@Microsoft</a></strong>, <strong><a href='https://github.com/phetsims'>@PhET</a></strong>
+      <a href='https://github.com/brandonLi8/brandonLi8'>coWMMO:,,    ,xWMMMM. MMNOl'.</a>               Pronouns: He/Him/His
+      <a href='https://github.com/brandonLi8/brandonLi8'>coWMMWX0OOOOO0KNWMMMMMMW0o,.</a>
+      <a href='https://github.com/brandonLi8/brandonLi8'>coWMMk,      .',:ldxOXMMWXOo,.</a>
+      <a href='https://github.com/brandonLi8/brandonLi8'>coWMMd,       :OK0Ko.,l0WMMMNx,.</a>            Contact
+      <a href='https://github.com/brandonLi8/brandonLi8'>coWMMd,       lNMMMx.  .kMMMMMk.</a>            -------
+      <a href='https://github.com/brandonLi8/brandonLi8'>coWMMd,       lNMMMx.   ;KMMMMX:</a>            Email: brandon.li@berkeley.edu
+      <a href='https://github.com/brandonLi8/brandonLi8'>cdMMMd,       lNMMMx.  .kMMMW0:.</a>            Linkedin: <strong><a href='https://www.linkedin.com/in/brandon-w-li'>https://www.linkedin.com/in/brandon-w-li</a></strong>
+      <a href='https://github.com/brandonLi8/brandonLi8'>cOMMMk'.......lNMMMx.  .OMW0o.</a>
+<a href='https://github.com/brandonLi8/brandonLi8'>.';;:l0WMMMMMWXK0OkkxkKWMMx..dko:.          . l;.</a>
+<a href='https://github.com/brandonLi8/brandonLi8'>.,ccllllllllllllllllllOWMMMx...          .'l0k. .</a>
+                    <a href='https://github.com/brandonLi8/brandonLi8'>,OMMNx:;cccccccc;cokXWMMK; .</a>
+               <a href='https://github.com/brandonLi8/brandonLi8'>.,ccldKWMMMMMMWNNNNNNWWMWWNo. .</a>
+                <a href='https://github.com/brandonLi8/brandonLi8'>''''''''''''''''''''''''''</a>
 </pre>
