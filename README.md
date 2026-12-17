@@ -5,10 +5,10 @@ $ neofetch
 <a href='https://github.com/brandonLi8/brandonLi8'>.,cloxOK00000KK00OOOOO00Okxdoc;..</a>
     <a href='https://github.com/brandonLi8/brandonLi8'>..lXMMM0l:;;,,;;:cox0XNMMWKkc'.</a>               Brandon Li
     <a href='https://github.com/brandonLi8/brandonLi8'>. cxMMMd,           ..;dXMMWKo.</a>               ----------
-      <a href='https://github.com/brandonLi8/brandonLi8'>coWMMd, '............cOWMMWOc,.</a>             Role: Senior Software Engineer | Tech Lead
+      <a href='https://github.com/brandonLi8/brandonLi8'>coWMMd, '............cOWMMWOc,.</a>             Role: Staff Software Engineer
       <a href='https://github.com/brandonLi8/brandonLi8'>coWMMd,  ';oxKWWWWWWWWl,0MMMMK:.</a>            School: UC Berkeley CS '23
       <a href='https://github.com/brandonLi8/brandonLi8'>coWMMd,      .dMMMMk.  .OMMMMO. .</a>           Website: <strong><a href='https://brandonwli.com'>https://brandonwli.com</a></strong>
-      <a href='https://github.com/brandonLi8/brandonLi8'>coWMMd,      .lWMMM0.  NMMMKc. .</a>            Experience: <strong><a href='https://ziphq.com'>@Zip</a></strong>, <strong><a href='https://github.com/microsoft'>@Microsoft</a></strong>, <strong><a href='https://github.com/phetsims'>@PhET</a></strong>
+      <a href='https://github.com/brandonLi8/brandonLi8'>coWMMd,      .lWMMM0.  NMMMKc. .</a>            Experience: <strong><a href='https://zip.com'>@Zip</a></strong>, <strong><a href='https://github.com/microsoft'>@Microsoft</a></strong>, <strong><a href='https://github.com/phetsims'>@PhET</a></strong>
       <a href='https://github.com/brandonLi8/brandonLi8'>coWMMO:,,    ,xWMMMM. MMNOl'.</a>               Pronouns: He/Him/His
       <a href='https://github.com/brandonLi8/brandonLi8'>coWMMWX0OOOOO0KNWMMMMMMW0o,.</a>
       <a href='https://github.com/brandonLi8/brandonLi8'>coWMMk,      .',:ldxOXMMWXOo,.</a>
